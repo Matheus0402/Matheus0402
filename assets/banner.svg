@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+<title id="title">José Matheus Cristo</title><desc id="desc">Computer Engineering Student | AI, Data Engineering and Back-end</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1528"/><stop offset="1" stop-color="#164362"/></linearGradient><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#7DC8F7" stroke-opacity=".09"/></pattern></defs>
+<rect width="1000" height="240" rx="16" fill="url(#bg)"/><rect width="1000" height="240" rx="16" fill="url(#grid)"/>
+<g fill="none" stroke="#79CAFF" stroke-opacity=".25" stroke-width="2"><path d="M750 0v42h90v45h160M1000 160h-100v40h-85v40M0 65h62v-28h85V0M0 195h110v-30h45"/><circle cx="840" cy="87" r="5"/><circle cx="900" cy="160" r="5"/><circle cx="110" cy="195" r="5"/><circle cx="62" cy="65" r="5"/></g>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle"><text x="500" y="57" font-size="14" letter-spacing="4" fill="#88C7F5">ENGINEERING · TECHNOLOGY</text><text x="500" y="112" font-size="44" font-weight="700" fill="#F0F6FC">José Matheus Cristo</text><text x="500" y="150" font-size="22" fill="#B7DDF8">Computer Engineering Student | UTFPR</text><text x="500" y="193" font-size="17" fill="#D4E5F4">Artificial Intelligence · Data Engineering · Back-end</text></g>
+</svg>
