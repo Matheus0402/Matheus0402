@@ -60,7 +60,7 @@ Estudo experimental individual sobre Bubble Sort e Insertion Sort, implementados
 Os resultados referem-se ao ambiente e às implementações avaliadas no artigo; não representam uma garantia universal de desempenho.  
 *Results are specific to the tested implementations and environment.*
 
-[Artigo completo / Full paper (PDF)](https://drive.google.com/file/d/1dPzJTMl2yU8PEmHYmf1gj5SiGhmn6u_e/view?usp=drivesdk) · [Apresentação / Slides](https://drive.google.com/file/d/1VwfqN6ep9wgm7uHjRnunN1LqRTcIoSGq/view?usp=drivesdk) · [Materiais e código / Materials and source code](https://drive.google.com/drive/folders/1vB056GXLyQdiwmz-zA19IHLdXDDJZfIt)
+**[Repositório do projeto / Research repository](https://github.com/Matheus0402/sorting-algorithms-benchmark)** · [Artigo completo / Full paper (PDF)](https://github.com/Matheus0402/sorting-algorithms-benchmark/blob/main/docs/artigo.pdf) · [Apresentação / Slides](https://github.com/Matheus0402/sorting-algorithms-benchmark/blob/main/docs/apresentacao.pdf) · [Dados / Data](https://github.com/Matheus0402/sorting-algorithms-benchmark/tree/main/data) · [Código / Source](https://github.com/Matheus0402/sorting-algorithms-benchmark/blob/main/src/comparacao.c)
 
 ## Projetos em destaque | Featured projects
 
