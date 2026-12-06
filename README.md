@@ -40,6 +40,28 @@ My academic projects involve C and Python programming, data structures, operatin
 
 **Fundamentos / Foundations:** estruturas de dados (data structures), algoritmos (algorithms), POO (OOP), IPC, concorrência (concurrency), testes (testing).
 
+## Pesquisa acadêmica | Academic research
+
+### Análise Comparativa Experimental: O Impacto do Custo das Instruções Práticas em Algoritmos O(n²)
+
+**Autor / Author:** José Matheus Cristo · Estrutura de Dados 2 · UTFPR
+
+Estudo experimental individual sobre Bubble Sort e Insertion Sort, implementados em C. A pesquisa compara tempo de execução, comparações, movimentações de elementos e consumo de memória do processo em vetores aleatórios, ordenados e inversos, com tamanhos de 10.000 a 50.000 elementos.
+
+*Individual experimental study comparing Bubble Sort and Insertion Sort in C, measuring execution time, comparisons, element movements and process memory usage across random, sorted and reverse-sorted inputs.*
+
+| Resultado / Result (50,000 elements) | Bubble Sort | Insertion Sort | Speedup |
+| :--- | ---: | ---: | ---: |
+| Aleatório / Random | 6,658.03 ms | 2,068.43 ms | 3.22× |
+| Inverso / Reverse-sorted | 6,362.94 ms | 4,122.38 ms | 1.54× |
+
+**Métodos / Methods:** C · GCC (-O0) · Windows QueryPerformanceCounter · PSAPI · Benchmarking · Análise de complexidade / Complexity analysis.
+
+Os resultados referem-se ao ambiente e às implementações avaliadas no artigo; não representam uma garantia universal de desempenho.  
+*Results are specific to the tested implementations and environment.*
+
+[Artigo completo / Full paper (PDF)](https://drive.google.com/file/d/1dPzJTMl2yU8PEmHYmf1gj5SiGhmn6u_e/view?usp=drivesdk) · [Apresentação / Slides](https://drive.google.com/file/d/1VwfqN6ep9wgm7uHjRnunN1LqRTcIoSGq/view?usp=drivesdk) · [Materiais e código / Materials and source code](https://drive.google.com/drive/folders/1vB056GXLyQdiwmz-zA19IHLdXDDJZfIt)
+
 ## Projetos em destaque | Featured projects
 
 | Projeto / Project | Descrição / Description | Linguagem |
