@@ -66,9 +66,10 @@ Os resultados referem-se ao ambiente e às implementações avaliadas no artigo;
 
 | Projeto / Project | Descrição / Description | Linguagem |
 | :--- | :--- | :---: |
+| [Sistema de gestão de eventos](https://github.com/Matheus0402/ProjetoFinalPOO) | Gestão de eventos com Tkinter, arquitetura de domínio e padrões Observer, Factory e State. <br> *Campus event management with a GUI, domain modeling and design patterns.* | Python |
 | [Concorrência com processos](https://github.com/Matheus0402/concorrencia-com-processos-C) | Produtor-consumidor e jantar dos filósofos com memória compartilhada, mutexes e semáforos. <br> *Producer-consumer and dining philosophers using shared memory and POSIX synchronization.* | C |
 | [Índice secundário — ED2](https://github.com/Matheus0402/indice-secundario-ED2) | Indexação e consulta de registros musicais, com testes automatizados. <br> *Secondary indexing, record retrieval and automated tests.* | Python |
-| [Sistema de gestão de eventos](https://github.com/Matheus0402/ProjetoFinalPOO) | Gestão de eventos acadêmicos com interface gráfica, POO e padrões de projeto. <br> *Campus event management with a GUI, OOP and design patterns.* | Python |
+| [Sistema de empréstimos da Atlética](https://github.com/Matheus0402/Projeto_Atletica) | Gestão de estoque e empréstimos esportivos com classes abstratas, herança e regras de negócio. <br> *Sports equipment loan management with object-oriented modeling.* | Python |
 
 Projetos acadêmicos desenvolvidos em equipe, com créditos nos respectivos repositórios.  
 *Academic team projects; contributors are credited in their respective repositories.*
