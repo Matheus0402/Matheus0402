@@ -42,6 +42,31 @@ My academic projects involve C and Python programming, data structures, operatin
 
 ## Pesquisa acadêmica | Academic research
 
+### Monitoramento de ruído ocupacional e verificação automática de EPI
+
+**Pesquisa em equipe / Team research** · Análise de Sistemas Lineares (SLCO4A) · UTFPR, 2026/2
+
+Estudo de caso sobre o ruído de uma linha de costura de bonés, contextualizado em Apucarana. Integra processamento digital de sinais, ponderação A derivada da função de transferência, análise espectral de Welch, STFT, wavelets e visão computacional para verificar protetores auriculares quando o gatilho de ruído é ativado.
+
+*Case study combining digital signal processing, A-weighting, spectral and time-frequency analysis, and computer vision to check hearing protection in a simulated cap sewing line.*
+
+| Resultado / Result | Valor / Value |
+| --- | ---: |
+| Cenários sintéticos / Synthetic scenarios | 5 |
+| F1 do gatilho com histerese / Hysteresis trigger F1 | 0.96 |
+| F1 da classe sem protetor / No-hearing-protection class F1 (2D wavelet + color, Random Forest) | 0.76 |
+| Erro médio nas fundamentais de oito máquinas simuladas / Mean fundamental frequency error | 0.11 Hz |
+
+**Tecnologias / Technologies:** Python · OpenCV · Fourier · STFT · Wavelets · Random Forest · SVM · YuNet.
+
+**Autores / Authors:** Felipe Caruzzo Rosini, João Victor Lourenço, João Vitor Prissão Oliveira, José Matheus Cristo e Pedro Cavalcante Antunes.
+
+Protótipo acadêmico: ruído industrial sintético, referência de nível por aplicativo e ensaios de câmera com uma pessoa em um ambiente. Não substitui instrumentação certificada nem avaliação ocupacional profissional.
+
+*Academic prototype, not a certified occupational safety instrument.*
+
+**[Repositório original do grupo / Original team repository](https://github.com/Caruzz0o/monitor-ruido-epi)**
+
 ### Análise Comparativa Experimental: O Impacto do Custo das Instruções Práticas em Algoritmos O(n²)
 
 **Autor / Author:** José Matheus Cristo · Estrutura de Dados 2 · UTFPR
@@ -78,7 +103,7 @@ Projetos acadêmicos desenvolvidos em equipe, com créditos nos respectivos repo
 
 <div align="center">
 
-<img src="./assets/portfolio-overview.svg" alt="5 projetos acadêmicos em destaque: 3 em Python e 2 em C" width="100%"/>
+<img src="./assets/portfolio-overview.svg" alt="6 projetos acadêmicos em destaque: 4 em Python e 2 em C" width="100%"/>
 
 </div>
 
