@@ -65,7 +65,7 @@ Protótipo acadêmico: ruído industrial sintético, referência de nível por a
 
 *Academic prototype, not a certified occupational safety instrument.*
 
-**[Repositório original do grupo / Original team repository](https://github.com/Caruzz0o/monitor-ruido-epi)**
+**[Meu repositório / My fork](https://github.com/Matheus0402/monitor-ruido-epi)** · [Repositório original do grupo / Original team repository](https://github.com/Caruzz0o/monitor-ruido-epi)
 
 ### Análise Comparativa Experimental: O Impacto do Custo das Instruções Práticas em Algoritmos O(n²)
 
