@@ -74,18 +74,17 @@ Os resultados referem-se ao ambiente e às implementações avaliadas no artigo;
 Projetos acadêmicos desenvolvidos em equipe, com créditos nos respectivos repositórios.  
 *Academic team projects; contributors are credited in their respective repositories.*
 
-## Atividade | GitHub activity
+## Portfólio e atividade | Portfolio & activity
 
 <div align="center">
 
-<a href="https://github.com/Matheus0402">
-<img height="165" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=Matheus0402&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github"/>
-<img height="165" alt="Most used repository languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Matheus0402&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true"/>
-</a>
-
-[Histórico de contribuições / Contribution history](https://github.com/Matheus0402#contribution-graph)
+<img src="./assets/portfolio-overview.svg" alt="5 projetos acadêmicos em destaque: 3 em Python e 2 em C" width="100%"/>
 
 </div>
+
+<sub>Resumo dos projetos acadêmicos destacados neste perfil, atualizado em dezembro de 2026. Não representa as estatísticas globais da conta. / Snapshot of featured academic projects, December 2026; not account-wide statistics.</sub>
+
+[Histórico de contribuições / Live contribution history](https://github.com/Matheus0402#contribution-graph) · [Todos os repositórios / All repositories](https://github.com/Matheus0402?tab=repositories)
 
 ## Contato | Let's connect
 
